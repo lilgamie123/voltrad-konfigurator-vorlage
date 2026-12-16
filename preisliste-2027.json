@@ -1,9 +1,9 @@
 {
   "jahr": 2027,
   "modelle": [
-    { "name": "Voltrad City",    "preis": 2599 },
-    { "name": "Voltrad Trail",   "preis": 3399 },
-    { "name": "Voltrad Cargo",   "preis": 4290 },
-    { "name": "Voltrad Kompakt", "preis": 2049 }
+    { "name": "Voltrad City",    "preis": 3599 },
+    { "name": "Voltrad Trail",   "preis": 4399 },
+    { "name": "Voltrad Cargo",   "preis": 5290 },
+    { "name": "Voltrad Kompakt", "preis": 6049 }
   ]
 }
